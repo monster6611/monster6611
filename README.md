@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>Networking projects, AIoT systems, and cybersecurity labs using Kali Linux<br><br>👯 I’m looking to collaborate on<br>Cybersecurity projects, ethical hacking tools, and network-based applications<br><br>🤝 I’m looking for help with<br>Advanced penetration testing, network security, and real-world attack simulations<br><br>🌱 I’m currently learning<br>Computer Networking, Ethical Hacking, and tools in Kali Linux<br><br>💬 Ask me about<br>Networking basics, Kali Linux tools, GitHub projects, and system security<br><br>⚡ Fun fact<br>I enjoy breaking systems (ethically 😄) to understand how to secure them better 🔐
+🔭 I’m currently working on<br>Networking projects, AIoT systems, and cybersecurity labs using Kali Linux<br><br>👯 I’m looking to collaborate on<br>Cybersecurity projects, ethical hacking tools, and network-based applications<br><br>🌱 I’m currently learning<br>Computer Networking, Ethical Hacking, and tools in Kali Linux<br><br>⚡ Fun fact<br>I enjoy breaking systems (ethically 😄) to understand how to secure them better 🔐
 
 
 ## 🌐 Socials:
